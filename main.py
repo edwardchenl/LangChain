@@ -1,3 +1,5 @@
+import llm_connector
+
 def main():
     print("Hello from langchain!")
 
